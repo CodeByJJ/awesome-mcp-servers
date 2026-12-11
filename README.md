@@ -289,6 +289,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Zenable](https://docs.zenable.io/integrations/mcp/getting-started)** - Clean up sloppy AI code and prevent vulnerabilities
 - **[ZenML](https://github.com/zenml-io/mcp-zenml)** - Interact with your MLOps and LLMOps pipelines through your [ZenML](https://www.zenml.io) MCP server
 - **[AnyCrawl](https://github.com/any4ai/anycrawl-mcp-server)** - [AnyCrawl](https://anycrawl.dev) MCP Server, Powerful web scraping and crawling for Cursor, Claude, and other LLM clients via the Model Context Protocol (MCP).
+- **[Kavel](https://www.kavel.ai/)** - Official remote MCP server (https://www.kavel.ai/api/mcp) for free AI video generation and AI image generation — 4K clips with sound, and images without an account or a card.
 
 ## Community Servers
 
